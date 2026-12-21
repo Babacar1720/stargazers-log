@@ -1,0 +1,23 @@
+[
+  {
+    "repository": "freeCodeCamp/freeCodeCamp",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "description": "A community-driven curriculum for learning web development.",
+    "language": "TypeScript",
+    "starredAt": "2025-02-14"
+  },
+  {
+    "repository": "vitejs/vite",
+    "url": "https://github.com/vitejs/vite",
+    "description": "A fast frontend build tool and development server.",
+    "language": "TypeScript",
+    "starredAt": "2025-01-28"
+  },
+  {
+    "repository": "cli/cli",
+    "url": "https://github.com/cli/cli",
+    "description": "GitHub's official command line tool.",
+    "language": "Go",
+    "starredAt": "2024-12-09"
+  }
+]
